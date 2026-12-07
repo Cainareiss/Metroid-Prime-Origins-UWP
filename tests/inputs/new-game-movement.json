@@ -1,0 +1,16 @@
+{
+  "2700": {"keysPressed": [13], "keysReleased": []},
+  "2702": {"keysPressed": [], "keysReleased": [13]},
+  "3100": {"keysPressed": [13], "keysReleased": []},
+  "3102": {"keysPressed": [], "keysReleased": [13]},
+  "3500": {"keysPressed": [13], "keysReleased": []},
+  "3502": {"keysPressed": [], "keysReleased": [13]},
+  "3900": {"keysPressed": [13], "keysReleased": []},
+  "3902": {"keysPressed": [], "keysReleased": [13]},
+  "8000": {"keysPressed": [39], "keysReleased": []},
+  "8045": {"keysPressed": [], "keysReleased": [39]},
+  "8200": {"keysPressed": [37], "keysReleased": []},
+  "8220": {"keysPressed": [], "keysReleased": [37]},
+  "8300": {"keysPressed": [32], "keysReleased": []},
+  "8320": {"keysPressed": [], "keysReleased": [32]}
+}

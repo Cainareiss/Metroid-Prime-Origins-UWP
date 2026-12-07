@@ -1,0 +1,7 @@
+{
+  "title": "Metroid Prime Origins",
+  "game_version": "locally supplied VM build",
+  "target": "Experimental x64 UWP / Xbox Dev Mode",
+  "status": "Experimental source; Windows and Xbox runtime behavior is not certified",
+  "expected_external_music_files": 54
+}

@@ -1,0 +1,25 @@
+# Locally supplied game files
+game/
+downloads/
+*.win
+*.wad
+*.ogg
+*.wav
+*.mp3
+game-assets.lock.json
+
+# Generated builds, logs, local state and signing material
+build*/
+dist/
+logs/
+state/
+*.msix
+*.appx
+*.appxbundle
+*.pfx
+*.cer
+*.pem
+*.key
+*.dmp
+*.pyc
+__pycache__/
